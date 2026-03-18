@@ -3,7 +3,7 @@
 ## Branch Strategy
 
 - `main` -> stable branch
-- `DEP` -> base development branch
+- `dev` -> base development branch
 - `feature/*` -> isolated work branches for new functionality
 
 ## Development Rules

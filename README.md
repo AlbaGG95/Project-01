@@ -87,13 +87,13 @@ These commands are not available yet because the application source code has not
 Branch strategy defined for the project:
 
 - `main` -> stable branch
-- `DEP` -> base development branch
+- `dev` -> base development branch
 - `feature/*` -> isolated work branches
 
 Recommended flow:
 
 1. Pull the latest changes
-2. Work from `DEP` or a `feature/*` branch
+2. Work from `dev` or a `feature/*` branch
 3. Commit small, clear increments
 4. Push changes back to GitHub regularly
 
